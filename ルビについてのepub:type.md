@@ -1,5 +1,19 @@
 村田試案
-
+<p xmlns:dct="http://purl.org/dc/terms/" xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
+  <a rel="license"
+     href="http://creativecommons.org/publicdomain/zero/1.0/">
+    <img src="http://i.creativecommons.org/p/zero/1.0/88x31.png" style="border-style: none;" alt="CC0" />
+  </a>
+  <br />
+  <a rel="dct:publisher"
+     href="https://github.com/Advanced-Publishing-Laboratory/A11Y">
+    <span property="dct:title">APL</span></a>は
+  <span property="dct:title">この文書「ルビについてのepub:type」</span>すべての著作権を放棄する。
+この文書は
+<span property="vcard:Country" datatype="dct:ISO3166"
+      content="JP" about="https://github.com/Advanced-Publishing-Laboratory/A11Y">
+  日本</span>で出版された。
+</p>
 
 # 1. ルビ用のepub:type属性値
 
@@ -38,14 +52,14 @@
 ## 1) 教科書をEPUB化する
 
 紙の教科書にもともとあるルビ（これは読みを表す）はruby-phonetics-primaryを付け、
-EPUB化のとき追加されたルビにはruby-phonetics-secondaryを付ける
-noteに相当するルビはない
+EPUB化のとき追加されたルビにはruby-phonetics-secondaryを付ける。
+noteに相当するルビはない。
 
 ## 2) もともとルビがついている原書を弱視者の邪魔にならないように表現する
 
 選択肢1: EPUB化の時点で邪魔になるルビは削除する（読み以外の注を表すルビに
-ついては本文に組み込んでもよい）
+ついては本文に組み込んでもよい）。
 
 選択肢2: EPUBリーダがruby-phonetics-*は隠してくれることに期待し、
 epub:typeをちゃんと付ける（読み以外の注を表すルビについては本文に組み
-込んでもよい）
+込んでもよい）。
