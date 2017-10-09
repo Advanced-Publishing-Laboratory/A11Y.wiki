@@ -8,7 +8,7 @@
   <a rel="dct:publisher"
      href="https://github.com/Advanced-Publishing-Laboratory/A11Y">
     <span property="dct:title">APL</span></a>は
-  <span property="dct:title">この文書「APLアクセシビリティガイドラインで規定する内容」</span>すべての著作権を放棄する。
+  <span property="dct:title">この文書「APLアクセシビリティガイドラインの規定概要」</span>すべての著作権を放棄する。
 この文書は
 <span property="vcard:Country" datatype="dct:ISO3166"
       content="JP" about="https://github.com/Advanced-Publishing-Laboratory/A11Y">
@@ -40,3 +40,7 @@
 
 
 # EPUBメタデータについての規定
+
+## accessMode
+## accessModeSufficient
+## accessibilityFeature
