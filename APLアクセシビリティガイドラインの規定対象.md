@@ -44,3 +44,7 @@
 ## accessMode
 ## accessModeSufficient
 ## accessibilityFeature
+
+# EPUBリーディングシステムについての規定
+
+どのようにEPUBリーディングシステムを実装すればアクセシブルになるのかは広く広く知られているわけではない。このガイドラインでは、実装者の参考になるような推奨事項を提供する。
