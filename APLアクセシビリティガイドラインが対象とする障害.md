@@ -49,8 +49,8 @@
 [内閣府　平成28年度　障害者白書](http://www8.cao.go.jp/shougai/whitepaper/h28hakusho/zenbun/siryo_02.html)
 ### 高次脳機能障害者
 約50万人
-高次脳機能障害情報・支援センター　平成20年　
-http://www.rehab.go.jp/brain_fukyu/qa/?_layoutmode=on#ct7-q01
+
+[高次脳機能障害情報・支援センター　平成20年](http://www.rehab.go.jp/brain_fukyu/qa/?_layoutmode=on#ct7-q01)
 
 
 
