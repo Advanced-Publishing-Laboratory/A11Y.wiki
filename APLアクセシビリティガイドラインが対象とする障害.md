@@ -35,22 +35,22 @@
 
 ### 学習障害者
 
-[文部科学省　平成24年　「通常の学級に在籍する発達障害の可能性のある特別な教育的支援を必要とする児童生徒に関する調査」]では約570万人(http://www.mext.go.jp/a_menu/shotou/tokubetu/material/__icsFiles/afieldfile/2012/12/10/1328729_01.pdf)
+[文部科学省　平成24年　「通常の学級に在籍する発達障害の可能性のある特別な教育的支援を必要とする児童生徒に関する調査」](http://www.mext.go.jp/a_menu/shotou/tokubetu/material/__icsFiles/afieldfile/2012/12/10/1328729_01.pdf)では約570万人
 
 ### 高齢者
-約3461万人
-[総務省　平成28年　統計からみた我が国の高齢者](http://www.stat.go.jp/data/topics/pdf/topics97.pdf)
+
+[総務省　平成28年　統計からみた我が国の高齢者](http://www.stat.go.jp/data/topics/pdf/topics97.pdf)では約3461万人。
 ### 知的障害者
-約74.1万人
-[内閣府　平成28年度　障害者白書](http://www8.cao.go.jp/shougai/whitepaper/h28hakusho/zenbun/siryo_02.html)
+
+[内閣府　平成28年度　障害者白書](http://www8.cao.go.jp/shougai/whitepaper/h28hakusho/zenbun/siryo_02.html)では約74.1万人。
 
 ### 精神障害者
-約392.4万人　
-[内閣府　平成28年度　障害者白書](http://www8.cao.go.jp/shougai/whitepaper/h28hakusho/zenbun/siryo_02.html)
-### 高次脳機能障害者
-約50万人
 
-[高次脳機能障害情報・支援センター　平成20年](http://www.rehab.go.jp/brain_fukyu/qa/?_layoutmode=on#ct7-q01)
+[内閣府　平成28年度　障害者白書](http://www8.cao.go.jp/shougai/whitepaper/h28hakusho/zenbun/siryo_02.html)では約392.4万人。
+### 高次脳機能障害者
+
+
+[高次脳機能障害情報・支援センター　平成20年](http://www.rehab.go.jp/brain_fukyu/qa/?_layoutmode=on#ct7-q01)では約50万人。
 
 
 
