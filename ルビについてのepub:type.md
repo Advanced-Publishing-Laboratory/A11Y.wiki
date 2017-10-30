@@ -15,16 +15,20 @@
   日本</span>で出版された。
 </p>
 
+改定方針: どうしても決めたいことだけを決める。総ルビとパラルビの使い分けをしたいことはあるがclass属性なりalternate style tagに任せる。
+
+
 # 1. ルビ用のepub:type属性値
 
-* `<ruby epub:type="ruby-phonetics-primary">...`
-  読みを表す主要なルビ
-* `<ruby epub:type="ruby-phonetics-secondary">...`
-  読みを表す補足のルビ
+* <s>`<ruby epub:type="ruby-phonetics-primary">...`
+  読みを表す主要なルビ</s>
+* <s>`<ruby epub:type="ruby-phonetics-secondary">...`
+  読みを表す補足のルビ</s>
 * `<ruby epub:type="ruby-note">...`
   読み以外の注を表すルビ
 
-指定されていない場合は、ruby-phonetics-primaryが指定されているものとみなす。
+<s>指定されていない場合は、ruby-phonetics-primaryが指定されているものとみなす。</s>
+指定されていない場合は、 読みを表すルビとみなす。
 
 備考: このコンベンションに従っていることをOPF中で明示する手段を
 導入すべきかも知れない。
@@ -33,28 +37,32 @@
 
 ## 1) 表示のとき
 
-ルビの表示について三つのモードを設ける（現実には、実質的に三番目のモードしかサポートしないリーダが多いだろう）。
+ruby-noteが指定されているrubyだけを表示し、それ以外のrubyは表示しないというモードを備えるリーダがあるかも知れない。
 
-* ruby-noteのみ表示
-* ruby-noteとruby-phonetics-primaryのみ表示
-* ruby-noteとruby-phonetics-primaryとruby-phonetics-secondaryのすべてを表示
+<s>ルビの表示について三つのモードを設ける（現実には、実質的に三番目のモードしかサポートしないリーダが多いだろう）。</s>
+
+<s>* ruby-noteのみ表示</s>
+<s>* ruby-noteとruby-phonetics-primaryのみ表示</s>
+<s>* ruby-noteとruby-phonetics-primaryとruby-phonetics-secondaryのすべてを表示</s>
 
 ## 2) 読み上げのとき
 
-- ruby-phonetics-primaryかruby-phonetics-secondaryが指定されたルビ
+<s>- ruby-phonetics-primaryかruby-phonetics-secondaryが指定されたルビ</s>
 
-本文とルビとで合わせて一度しか読み上げない。
+<s>本文とルビとで合わせて一度しか読み上げない。</s>
 
-- ruby-noteが指定されたルビ
+<s>- ruby-noteが指定されたルビ</s>
 
-本文とルビとで二回読み上げる。
+<s>本文とルビとで二回読み上げる。</s>
+
+ruby-noteが指定されているルビは読み上げ、それ以外のルビは読み上げないというモードを備えるリーダがあるかも知れない。
 
 # 3. EPUB出版物の準備
 
 ## 1) 教科書をEPUB化する
 
-紙の教科書にもともとあるルビ（これは読みを表す）はruby-phonetics-primaryを付け、
-EPUB化のとき追加されたルビにはruby-phonetics-secondaryを付ける。
+<s>紙の教科書にもともとあるルビ（これは読みを表す）はruby-phonetics-primaryを付け、
+EPUB化のとき追加されたルビにはruby-phonetics-secondaryを付ける。</s>
 noteに相当するルビはない。
 
 ## 2) もともとルビがついている原書を弱視者の邪魔にならないように表現する
@@ -62,6 +70,11 @@ noteに相当するルビはない。
 選択肢1: EPUB化の時点で邪魔になるルビは削除する（読み以外の注を表すルビに
 ついては本文に組み込んでもよい）。
 
-選択肢2: EPUBリーダがruby-phonetics-*は隠してくれることに期待し、
+<s>選択肢2: EPUBリーダがruby-phonetics-*は隠してくれることに期待し、
 epub:typeをちゃんと付ける（読み以外の注を表すルビについては本文に組み
-込んでもよい）。
+込んでもよい）。</s>
+
+## 3) 総ルビとパラルビの両方を一つのEPUB出版物で表現する
+
+<s>パラルビ表示のときに表示するルビにはruby-phonetics-primaryを指定し
+総ルビ表示のときだけ表示するルビにはruby-phonetics-secondaryを付ける。</s>
